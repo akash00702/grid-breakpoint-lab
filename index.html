@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grid Breakpoint Lab</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="grid.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<main>
+<header><p class="eyebrow">LAYOUT TOOL / 01</p><h1>Grid Breakpoint Lab</h1>
+<p>Find the exact width where another card fits. Then take the CSS with you.</p></header>
+<form class="controls" id="controls">
+<label>Preview width (px) <input id="width" type="number" min="160" max="2000" value="560" required></label>
+<label>Minimum card (px) <input id="minimum" type="number" min="80" max="600" value="160" required></label>
+<label>Gap (px) <input id="gap" type="number" min="0" max="64" value="16" required></label>
+<label>Cards <input id="cards" type="number" min="1" max="30" value="7" required></label>
+<button type="submit">Update preview</button>
+</form>
+<p class="result" id="result" role="status"></p>
+<section aria-labelledby="preview-heading">
+<h2 id="preview-heading">Preview</h2>
+<p>If the canvas is wider than your screen, scroll it horizontally.</p>
+<div class="viewport" tabindex="0" role="region" aria-label="Scrollable grid preview"><div id="preview"></div></div>
+</section>
+<section class="code" aria-label="Generated CSS"><label for="css">Generated CSS</label><textarea id="css" rows="5" readonly spellcheck="false"></textarea><button type="button" id="select">Select CSS</button></section>
+</main>
+</body>
+</html>
